@@ -1,6 +1,6 @@
 # BIENVENUE SUR SIMULATION D'UN LAN VIRTUELLE
 
-<img width="1536" height="1024" alt="ChatGPT Image 12 oct  2025, 15_25_53" src="https://github.com/user-attachments/assets/e808fb47-4275-46dc-a18d-c6bb05a0b521" />
+<img width="1536" height="1024" alt="ChatGPT Image 12 oct  2025, 15_31_50" src="https://github.com/user-attachments/assets/cd8cfd9d-2f4e-4ff9-b465-ddff04c9e428" />
 
 Ce projet a pour objectif de simuler le fonctionnement d’un réseau local (LAN) en langage C, en reproduisant les interactions entre stations et commutateurs (switchs).
 L’application lit un fichier de configuration décrivant les équipements et leurs connexions, construit une représentation interne du réseau sous forme de graphe, puis permet de simuler l’envoi de trames Ethernet entre différentes machines.
