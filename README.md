@@ -1,15 +1,15 @@
 # BIENVENUE SUR SIMULATION D'UN LAN VIRTUELLE
 
-
+<img width="1536" height="1024" alt="ChatGPT Image 12 oct  2025, 15_25_53" src="https://github.com/user-attachments/assets/e808fb47-4275-46dc-a18d-c6bb05a0b521" />
 
 Ce projet a pour objectif de simuler le fonctionnement d’un réseau local (LAN) en langage C, en reproduisant les interactions entre stations et commutateurs (switchs).
 L’application lit un fichier de configuration décrivant les équipements et leurs connexions, construit une représentation interne du réseau sous forme de graphe, puis permet de simuler l’envoi de trames Ethernet entre différentes machines.
 Les commutateurs apprennent automatiquement les adresses MAC des stations pour gérer la commutation de manière dynamique.
-Ce projet a été réalisé pour appliquer les notions de :
 
-Programmation en langage C
-Structures de données dynamiques
-Concepts fondamentaux des réseaux informatiques
+Ce projet a été réalisé pour appliquer les notions de :
+- Programmation en langage C
+- Structures de données dynamiques
+- Concepts fondamentaux des réseaux informatiques
 
 ## Technologies utilisées
 - **Langage C (ANSI C99)**  
@@ -18,7 +18,6 @@ Concepts fondamentaux des réseaux informatiques
 - **Structures : graphes, tableaux, unions, énumérations**  
 - **Lecture/écriture de fichiers (`fopen`, `fgets`, `fclose`)**  
 - **Interface console interactive (bibliothèque `<termios>`)**
-
 
 ## Installation et lancement  
 
