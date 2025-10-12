@@ -1,6 +1,7 @@
 # BIENVENUE SUR SIMULATION D'UN LAN VIRTUELLE
 
   <img src="https://github.com/user-attachments/assets/7d16e94a-de34-4da2-ac8b-6fe92e2d71ee" alt="Illustration du projet" width="400">
+[Group 2297 (3).pdf](https://github.com/user-attachments/files/22871427/Group.2297.3.pdf)
 
 <p align="center"><sub>Illustration : Designed by <a href="https://www.freepik.com/author/macrovector">macrovector</a> / <a href="https://www.freepik.com/">Freepik</a></sub></p>
 
