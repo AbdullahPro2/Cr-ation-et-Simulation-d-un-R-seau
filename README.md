@@ -135,7 +135,7 @@ ACK reçue par 54:D6:A6:82:C5:01 de la part de 54:D6:A6:82:C5:01 : ACK: Message 
 Projet réalisé dans le cadre du **BUT Informatique**  
 
 - **Étudiant :** [Thomas Barseghian](https://github.com/thomasbarseghian)
-- **Binôme :** Abdullah Nezami
+- **Binôme :** [Abdullah Nezami](https://github.com/AbdullahPro2)
 
 ---
 
