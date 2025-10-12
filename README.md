@@ -1,6 +1,6 @@
 # BIENVENUE SUR SIMULATION D'UN LAN VIRTUELLE
 
-![images](https://github.com/user-attachments/assets/9776ea6b-2120-47e0-af03-f58081283390)
+
 
 Ce projet a pour objectif de simuler le fonctionnement d’un réseau local (LAN) en langage C, en reproduisant les interactions entre stations et commutateurs (switchs).
 L’application lit un fichier de configuration décrivant les équipements et leurs connexions, construit une représentation interne du réseau sous forme de graphe, puis permet de simuler l’envoi de trames Ethernet entre différentes machines.
