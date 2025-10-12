@@ -28,7 +28,7 @@ Concepts fondamentaux des réseaux informatiques
 
 ### 1. Cloner le projet  
 ```bash
-git clone https://github.com/thomasbarseghian/LAN-Virtuelle.git
+git clone https://github.com/AbdullahPro2/Creation-et-Simulation-dun-Reseau.git
 cd LAN-Virtuelle
 ```
 
@@ -104,3 +104,46 @@ Switch 1 (MAC 01:45:23:A6:F7:02) inspecte la trame...
 
 ACK reçue par 54:D6:A6:82:C5:01 de la part de 54:D6:A6:82:C5:01 : ACK: Message reçu
 ```
+## Fonctionnalités  
+
+### Lecture et construction du réseau  
+- Lecture d’un fichier de configuration décrivant les équipements et les connexions  
+- Vérification du format et du nombre d’éléments  
+- Allocation dynamique de la structure du graphe  
+
+### Simulation de communication  
+- Sélection des machines émettrice et réceptrice via un menu interactif  
+- Envoi de trames Ethernet avec apprentissage automatique des adresses MAC  
+- Gestion des réponses de type **ACK** pour valider la réception  
+- Affichage complet des étapes de la communication dans la console  
+
+### Fonctions utilitaires  
+- Conversion et validation des adresses MAC et IP  
+- Affichage des tables de commutation des switchs  
+- Détection de boucles réseau et protection anti-récursion  
+
+---
+
+## Cahier des charges  
+
+| Objectif | Détails |
+|-----------|----------|
+| Lecture du fichier de configuration | Vérifier la syntaxe et extraire les équipements et arêtes |
+| Représentation du réseau | Graphe : nœuds = équipements, arêtes = connexions |
+| Simulation d’échanges Ethernet | Envoi de trames, apprentissage des adresses MAC, gestion ACK |
+| Interface utilisateur | Menu interactif (flèches haut/bas, validation par Entrée) |
+| Fiabilité | Vérification des erreurs et gestion de la mémoire dynamique |
+
+---
+
+## Auteurs  
+Projet réalisé dans le cadre du **BUT Informatique**  
+
+- **Étudiant :** Thomas Barseghian
+- **Binôme :** Abdullah Nezami
+
+---
+
+## Licence  
+Projet académique – usage pédagogique uniquement.  
+Toute réutilisation à des fins éducatives est autorisée avec mention de la source.  
